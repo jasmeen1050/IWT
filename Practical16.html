@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    /* Pseudo-classes */
+    a:hover { color: red; }
+    li:first-child { font-weight: bold; }
+    tr:nth-child(even) { background: lightblue; }
+    input:focus { background: yellow; }
+
+    /* Pseudo-elements */
+    h2::before { content: "* "; color: orange; }
+    h2::after { content: " (New)"; color: green; }
+    p::first-letter { font-size: 30px; color: blue; }
+  </style>
+</head>
+<body>
+  <h2>College Notices</h2>
+  <p>Welcome to the college notice board.</p>
+  <ul>
+    <li><a href="#">Admission Open</a></li>
+    <li>Exam Schedule</li>
+    <li>Holiday Notice</li>
+  </ul>
+  <table border="1">
+    <tr><td>Maths</td><td>10 Dec</td></tr>
+    <tr><td>Physics</td><td>12 Dec</td></tr>
+    <tr><td>English</td><td>14 Dec</td></tr>
+  </table>
+  <br>
+  <input type="text" placeholder="Click here">
+</body>
+</html>

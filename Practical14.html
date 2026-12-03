@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial; margin: 0; padding: 20px; background: #fff7ed; }
+    h1 { text-align: center; }
+    .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .item {
+      flex: 1 1 250px;
+      max-width: 320px;
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+</head>
+<body>
+  <h1>Our Menu</h1>
+  <div class="menu">
+    <div class="item"><h3>Pizza</h3><p>Rs. 250</p></div>
+    <div class="item"><h3>Burger</h3><p>Rs. 120</p></div>
+    <div class="item"><h3>Pasta</h3><p>Rs. 180</p></div>
+    <div class="item"><h3>Sandwich</h3><p>Rs. 90</p></div>
+    <div class="item"><h3>Fries</h3><p>Rs. 80</p></div>
+  </div>
+</body>
+</html>
