@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial; margin: 0; }
+    header { background: #b91c1c; color: white; padding: 2vw; text-align: center; }
+    .container { display: flex; flex-direction: column; padding: 2%; gap: 15px; }
+    .news, .sidebar { background: #f3f3f3; padding: 1rem; }
+    .sidebar { background: #fde68a; }
+    /* Tablet: 600px and wider */
+    @media (min-width: 600px) {
+      .container { flex-direction: row; }
+      .news { flex: 2; }
+      .sidebar { flex: 1; }
+    }
+    /* Desktop: 992px and wider */
+    @media (min-width: 992px) {
+      .container { max-width: 1000px; margin: auto; }
+      header h1 { font-size: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Daily News</h1></header>
+  <div class="container">
+    <div class="news">
+      <h2>Top Story</h2>
+      <p>University students launch a new app to track bus timings in real time.</p>
+    </div>
+    <div class="sidebar">
+      <h3>Trending</h3>
+      <p>Sports, Weather, Education</p>
+    </div>
+  </div>
+</body>
+</html>
