@@ -1,8 +1,0 @@
-body { font-family: Arial, sans-serif; }
-.hero { background-color: #1e3a8a; }
-.card { transition: transform 0.3s; }
-.card:hover { transform: scale(1.05); }
-
-@media (max-width: 576px) {
-  .hero h1 { font-size: 24px; }
-}
