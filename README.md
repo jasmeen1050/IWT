@@ -2,6 +2,4 @@
 
 Practical files by Jasmeen Kaur (Roll No. 2610991050), Chitkara University.
 
-Each practical is a separate file: `Practical01.html` to `Practical24.html`.
-Practical 1 is theory-based, so its file is a simple HTML page with the explanation.
-Practicals 11 and 24 also have their own CSS files.
+Each practical is a separate folder: `Practical01` to `Practical24` inside which i have attached their specific html and CSS file along with the screenshot of the ouput.
